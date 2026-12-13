@@ -1,5 +1,10 @@
 # TD-FCH
-This repo is the official implementation for [Discriminative Temporal Features for Skeleton-Based Action Recognition]
+
+**Title:** Discriminative Temporal Features for Skeleton-Based Human Action Recognition
+
+**Authors:** Ying Zhang, Qiao Zhang, Maoliang Yin, Shurong Yang, Shuang Liu, Jianqin Yin, and Changchun Hua
+
+This repo is the official implementation of the above paper.
 
 ## Architecture
 ![image](src/overview.png)
